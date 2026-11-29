@@ -2,16 +2,16 @@
   "10y": {
     "zone": "Savers' Market (strong)",
     "real_rate": 2.7,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   },
   "short": {
     "zone": "Neutral",
     "real_rate": -0.13,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   },
   "fed": {
     "zone": "Savers' Market",
     "real_rate": 0.62,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   }
 }
